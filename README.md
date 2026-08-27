@@ -100,8 +100,9 @@
 ## `// GITHUB ACTIVITY`
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saran-raj-dev&show_icons=true&hide_border=true&count_private=true&bg_color=0a0a12&title_color=39ff8f&icon_color=7c3aed&text_color=c7c7d6" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saran-raj-dev&hide_border=true&background=0a0a12&ring=39ff8f&fire=7c3aed&currStreakLabel=39ff8f" alt="GitHub streak" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=saran-raj-dev&hide_border=true&background=0a0a12&ring=39ff8f&fire=7c3aed&currStreakLabel=39ff8f" alt="GitHub streak" height="165" /><br/>
+  <img src="https://img.shields.io/github/followers/saran-raj-dev?style=flat-square&label=followers&color=39ff8f&labelColor=101018" alt="Followers" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/saran-raj-dev&label=public+repos&query=public_repos&style=flat-square&color=7c3aed&labelColor=101018" alt="Public repos" />
 </div>
 
 <br/>

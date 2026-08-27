@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="130" viewBox="0 0 960 130">
+  <defs><style>
+  .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+  .mono { font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
+</style></defs>
+  <rect width="960" height="130" fill="#0a0a12"/>
+  <text x="48" y="30" class="mono" font-size="13" fill="#5f5f72" letter-spacing="2">// PHILOSOPHY</text>
+  
+    <g transform="translate(48.0,58)">
+      <rect width="132.3" height="46" rx="8" fill="#101018" stroke="#22222e" stroke-width="1"/>
+      <circle cx="18" cy="23" r="3" fill="#39ff8f"/>
+      <text x="30" y="28" class="mono" font-size="13" fill="#e5e5ec">Understand it.</text>
+    </g><text x="183.3" y="87" class="mono" font-size="14" fill="#40404f">&#8594;</text>
+    <g transform="translate(194.3,58)">
+      <rect width="132.3" height="46" rx="8" fill="#101018" stroke="#22222e" stroke-width="1"/>
+      <circle cx="18" cy="23" r="3" fill="#7c3aed"/>
+      <text x="30" y="28" class="mono" font-size="13" fill="#e5e5ec">Build it.</text>
+    </g><text x="329.7" y="87" class="mono" font-size="14" fill="#40404f">&#8594;</text>
+    <g transform="translate(340.7,58)">
+      <rect width="132.3" height="46" rx="8" fill="#101018" stroke="#22222e" stroke-width="1"/>
+      <circle cx="18" cy="23" r="3" fill="#f43f5e"/>
+      <text x="30" y="28" class="mono" font-size="13" fill="#e5e5ec">Break it.</text>
+    </g><text x="476.0" y="87" class="mono" font-size="14" fill="#40404f">&#8594;</text>
+    <g transform="translate(487.0,58)">
+      <rect width="132.3" height="46" rx="8" fill="#101018" stroke="#22222e" stroke-width="1"/>
+      <circle cx="18" cy="23" r="3" fill="#38bdf8"/>
+      <text x="30" y="28" class="mono" font-size="13" fill="#e5e5ec">Fix it.</text>
+    </g><text x="622.3" y="87" class="mono" font-size="14" fill="#40404f">&#8594;</text>
+    <g transform="translate(633.3,58)">
+      <rect width="132.3" height="46" rx="8" fill="#101018" stroke="#22222e" stroke-width="1"/>
+      <circle cx="18" cy="23" r="3" fill="#39ff8f"/>
+      <text x="30" y="28" class="mono" font-size="13" fill="#e5e5ec">Ship it.</text>
+    </g><text x="768.7" y="87" class="mono" font-size="14" fill="#40404f">&#8594;</text>
+    <g transform="translate(779.7,58)">
+      <rect width="132.3" height="46" rx="8" fill="#101018" stroke="#22222e" stroke-width="1"/>
+      <circle cx="18" cy="23" r="3" fill="#7c3aed"/>
+      <text x="30" y="28" class="mono" font-size="13" fill="#e5e5ec">Repeat.</text>
+    </g>
+</svg>

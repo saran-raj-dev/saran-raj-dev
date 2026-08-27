@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="158" viewBox="0 0 960 158">
+  <defs>
+    <style>
+      .mono { font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="960" height="158" fill="#0a0a12"/>
+  <text x="48" y="30" class="mono" font-size="13" fill="#5f5f72" letter-spacing="2">// TOOLS &amp; STACK</text>
+  
+        <g transform="translate(48.0,56)">
+          <rect width="83.2" height="34" rx="8" fill="#101018" stroke="#23232f" stroke-width="1"/>
+          <circle cx="18" cy="17.0" r="3" fill="#39ff8f"/>
+          <text x="30" y="21.5" class="mono" font-size="13" fill="#c7c7d6">Python</text>
+        </g>
+        <g transform="translate(145.2,56)">
+          <rect width="50.4" height="34" rx="8" fill="#101018" stroke="#23232f" stroke-width="1"/>
+          <circle cx="18" cy="17.0" r="3" fill="#39ff8f"/>
+          <text x="30" y="21.5" class="mono" font-size="13" fill="#c7c7d6">Go</text>
+        </g>
+        <g transform="translate(209.6,56)">
+          <rect width="66.8" height="34" rx="8" fill="#101018" stroke="#23232f" stroke-width="1"/>
+          <circle cx="18" cy="17.0" r="3" fill="#39ff8f"/>
+          <text x="30" y="21.5" class="mono" font-size="13" fill="#c7c7d6">Rust</text>
+        </g>
+        <g transform="translate(290.4,56)">
+          <rect width="42.2" height="34" rx="8" fill="#101018" stroke="#23232f" stroke-width="1"/>
+          <circle cx="18" cy="17.0" r="3" fill="#39ff8f"/>
+          <text x="30" y="21.5" class="mono" font-size="13" fill="#c7c7d6">C</text>
+        </g>
+        <g transform="translate(346.6,56)">
+          <rect width="75.0" height="34" rx="8" fill="#101018" stroke="#23232f" stroke-width="1"/>
+          <circle cx="18" cy="17.0" r="3" fill="#39ff8f"/>
+          <text x="30" y="21.5" class="mono" font-size="13" fill="#c7c7d6">Linux</text>
+        </g>
+        <g transform="translate(435.6,56)">
+          <rect width="83.2" height="34" rx="8" fill="#101018" stroke="#23232f" stroke-width="1"/>
+          <circle cx="18" cy="17.0" r="3" fill="#39ff8f"/>
+          <text x="30" y="21.5" class="mono" font-size="13" fill="#c7c7d6">Docker</text>
+        </g>
+        <g transform="translate(532.8,56)">
+          <rect width="58.6" height="34" rx="8" fill="#101018" stroke="#23232f" stroke-width="1"/>
+          <circle cx="18" cy="17.0" r="3" fill="#39ff8f"/>
+          <text x="30" y="21.5" class="mono" font-size="13" fill="#c7c7d6">Git</text>
+        </g>
+        <g transform="translate(605.4,56)">
+          <rect width="116.0" height="34" rx="8" fill="#101018" stroke="#23232f" stroke-width="1"/>
+          <circle cx="18" cy="17.0" r="3" fill="#39ff8f"/>
+          <text x="30" y="21.5" class="mono" font-size="13" fill="#c7c7d6">PostgreSQL</text>
+        </g>
+        <g transform="translate(735.4,56)">
+          <rect width="116.0" height="34" rx="8" fill="#101018" stroke="#23232f" stroke-width="1"/>
+          <circle cx="18" cy="17.0" r="3" fill="#39ff8f"/>
+          <text x="30" y="21.5" class="mono" font-size="13" fill="#c7c7d6">Networking</text>
+        </g>
+        <g transform="translate(48.0,102)">
+          <rect width="157.0" height="34" rx="8" fill="#101018" stroke="#23232f" stroke-width="1"/>
+          <circle cx="18" cy="17.0" r="3" fill="#39ff8f"/>
+          <text x="30" y="21.5" class="mono" font-size="13" fill="#c7c7d6">Protocol Design</text>
+        </g>
+        <g transform="translate(219.0,102)">
+          <rect width="189.8" height="34" rx="8" fill="#101018" stroke="#23232f" stroke-width="1"/>
+          <circle cx="18" cy="17.0" r="3" fill="#39ff8f"/>
+          <text x="30" y="21.5" class="mono" font-size="13" fill="#c7c7d6">Distributed Systems</text>
+        </g>
+        <g transform="translate(422.8,102)">
+          <rect width="50.4" height="34" rx="8" fill="#101018" stroke="#23232f" stroke-width="1"/>
+          <circle cx="18" cy="17.0" r="3" fill="#39ff8f"/>
+          <text x="30" y="21.5" class="mono" font-size="13" fill="#c7c7d6">AI</text>
+        </g>
+</svg>
